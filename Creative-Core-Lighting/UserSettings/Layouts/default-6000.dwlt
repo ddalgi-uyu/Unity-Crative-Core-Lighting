@@ -119,7 +119,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 38
+  controlID: 48
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -145,7 +145,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 100}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 39
+  controlID: 49
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 50}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 40
+  controlID: 50
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -301,8 +301,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 360
-    y: 24
+    x: 368
+    y: 88
     width: 1091
     height: 515
   m_SerializedDataModeController:
@@ -929,9 +929,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 3.6715312, y: -67.28146, z: 23.991432}
+    m_Target: {x: -4.8951015, y: 3.1788197, z: -2.1783988}
     speed: 2
-    m_Value: {x: 3.6715312, y: -67.28146, z: 23.991432}
+    m_Value: {x: -4.8951015, y: 3.1788197, z: -2.1783988}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -977,13 +977,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.54030186, y: -0.015144945, z: 0.00972592, w: 0.841283}
+    m_Target: {x: 0.10317358, y: 0.40787578, z: -0.046474427, w: 0.9060343}
     speed: 2
-    m_Value: {x: -0.54030186, y: 0.015144946, z: -0.00972592, w: -0.841283}
+    m_Value: {x: 0.10317021, y: 0.40786245, z: -0.04647291, w: 0.9060047}
   m_Size:
-    m_Target: 43.993256
+    m_Target: 2.5687551
     speed: 2
-    m_Value: 43.993256
+    m_Value: 2.5687551
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1013,9 +1013,9 @@ MonoBehaviour:
   m_SceneVisActive: 1
   m_LastLockedObject: {fileID: 0}
   m_LastDebugDrawMode:
-    drawMode: 35
-    name: Contributors / Receivers
-    section: Lighting
+    drawMode: 18
+    name: Baked Lightmap
+    section: Baked Global Illumination
   m_ViewIsLockedToObject: 0
 --- !u!114 &13
 MonoBehaviour:
@@ -1038,8 +1038,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 24
+    x: 9
+    y: 88
     width: 358
     height: 515
   m_SerializedDataModeController:
@@ -1056,9 +1056,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 
-      m_LastClickedID: 0
-      m_ExpandedIDs: ae5affff888effff3690ffff14cbffff04e4ffffc6ebffffa0990000f0990000
+      m_SelectedIDs: 06a00000
+      m_LastClickedID: 40966
+      m_ExpandedIDs: beeefeff80f6ffff82f6ffff20fbffff02a00000
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1258,8 +1258,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 0
-    y: 565
+    x: 9
+    y: 629
     width: 1451
     height: 348
   m_SerializedDataModeController:
@@ -1284,7 +1284,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/CreativeCore_Lighting/Prefabs
+    - Assets/CreativeCore_Lighting/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1294,16 +1294,16 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 16
   m_LastFolders:
-  - Assets/CreativeCore_Lighting/Prefabs
+  - Assets/CreativeCore_Lighting/Scenes
   m_LastFoldersGridSize: 16
   m_LastProjectPath: "C:\\Users\\lovba\\OneDrive\\\u684C\u9762\\Creative-Core-Lighting\\Creative-Core-Lighting"
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 24}
-    m_SelectedIDs: c8980000
-    m_LastClickedID: 39112
-    m_ExpandedIDs: 00000000ea930000
+    m_SelectedIDs: 00960000
+    m_LastClickedID: 38400
+    m_ExpandedIDs: 00000000ea930000c89500000096000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1378,7 +1378,7 @@ MonoBehaviour:
       m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 0}
+      m_ClientGUIView: {fileID: 10}
     m_CreateAssetUtility:
       m_EndAction: {fileID: 0}
       m_InstanceID: 0
@@ -1447,8 +1447,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1453
-    y: 24
+    x: 1461
+    y: 88
     width: 449
     height: 889
   m_SerializedDataModeController:
